@@ -1,0 +1,3 @@
+import './globals.css';
+export const metadata={title:'QuizVerse - Trivia For Everyone',description:'Colorful daily trivia, quizzes, categories, challenges, and leaderboards.'};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body><nav className="nav"><a className="brand" href="/"><img src="/quizverse-logo.png"/>QuizVerse</a><div className="links"><a href="/">Home</a><a href="/#quizzes">Quizzes</a><a href="/admin">Admin</a><a href="/about">About</a><a href="/contact">Contact</a></div></nav>{children}<footer className="footer">© {new Date().getFullYear()} QuizVerse.online • Play. Learn. Challenge. Repeat.</footer></body></html>}

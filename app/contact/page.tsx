@@ -1,0 +1,1 @@
+export default function Page(){return <main className="section"><div className="card"><h1>Contact</h1><p>QuizVerse is a colorful trivia website for daily quizzes, learning, and fun challenges. This page is included so the site is ready for a serious launch and future ad approval.</p></div></main>}
